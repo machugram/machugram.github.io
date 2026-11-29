@@ -17,3 +17,4 @@ tags:
 - [Jos Visser — Shiny Object Syndrome](https://josvisser.substack.com/p/shiny-object-syndrome)
 - [Jos Visser — Ten Things Not to Worry About Regarding AI](https://josvisser.substack.com/p/ten-things-not-to-worry-about-regarding)
 - [Thinking Machines — Defeating Nondeterminism in LLM Inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/)
+- [The "99 Phones" Google Map Art ](https://www.simonweckert.com/googlemapshacks.html)

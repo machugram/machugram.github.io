@@ -7,8 +7,6 @@ tags:
   - canvas
   - macos
   - ai
-aliases:
-  - canvas/tidy
 ---
 
 Scratch notes and field findings from building and live-testing [[projects/coffer | Coffer]] (`~/Documents/door`, live at [coffer.magio.ie](https://coffer.magio.ie)) on a 3-display Apple M3 Pro setup (`Built-in Retina XDR` `3024×1964` at `X = 0`, `DELL P2419H (1)` `1920×1080` at `X = -1920`, `DELL P2419H (2)` `1920×1080` at `X = -3840`).
